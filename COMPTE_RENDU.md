@@ -1,5 +1,13 @@
 # Compte rendu — TP 3 : Microservices, Kafka et sécurité OAuth2 / JWT
 
+**Université Abdelmalek Essaadi**  
+**Faculté Polydisciplinaire à Larache (FPL) — Département Informatique**  
+- **Formation :** Master DevOps et Cloud Computing (S3)  
+- **Module :** Architecture Orientée Services et APIs  
+- **Enseignant :** Pr. Mohammed ACHKARI BEGDOURI  
+- **Réalisé par :** Zakaria Mouada  
+- **Année universitaire :** 2026 / 2027
+
 ## 1. Architecture réalisée
 
 Adaptation de la partie A pour **Ubuntu Linux** : MySQL 8.0 et Apache Kafka 3.9.1 (mode KRaft mono-nœud, sans ZooKeeper) s'exécutent via `docker-compose.yml`. Les trois microservices Spring Boot 3.5.16 (Java 21) s'exécutent directement sur l'hôte avec Maven/Java 21.
