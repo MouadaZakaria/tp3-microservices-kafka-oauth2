@@ -1,0 +1,15 @@
+target/
+*/target/
+auth-service/keys/private.pem
+**/keys/private.pem
+
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+*.log
+*.pid
+.DS_Store
