@@ -83,19 +83,19 @@ Politique d'autorisation appliquée sur `filiere-service` et `etudiant-service` 
 ## 5. Captures d'écran (à insérer)
 
 ### 5.1 Trois services démarrés (`auth-service:9000`, `filiere-service:8081`, `etudiant-service:8082`)
-> `TODO: Insérer ici la capture d'écran des trois terminaux / journaux de démarrage.`
+![Description](screenshots/s1.png)
 
 ### 5.2 Événements du topic Kafka `faculte.filieres.v1` (`CREATED`, `UPDATED`, `DELETED`)
-> `TODO: Insérer ici la capture d'écran de kafka-console-consumer.sh affichant les 3 événements JSON.`
+![Description](screenshots/s2.png)
 
 ### 5.3 Table `filieres_snapshot` dans `etudiant_db` (avec `active = 0` après suppression)
-> `TODO: Insérer ici la capture d'écran de SELECT * FROM filieres_snapshot; montrant libelle='Cloud & DevOps' et active=0.`
+![Description](screenshots/s3.png)
 
 ### 5.4 Réponse JSON `Etudiant` enrichie (`GET /api/etudiants/{id}`)
-> `TODO: Insérer ici la capture d'écran montrant l'objet filiere imbriqué (id, code, libelle, active).`
+![Description](screenshots/s4.png)
 
 ### 5.5 Tests `401` / `403` et matrice `T01`–`T16`
-> `TODO: Insérer ici la capture d'écran de l'exécution de ./test-matrix.sh (et/ou Postman).`
+![Description](screenshots/s5.png)
 
 ### 5.6 Flux refresh token (`POST /api/auth/refresh`, rejet sur API métier et rejet d'un access token sur `/refresh`)
-> `TODO: Insérer ici la capture d'écran de la démonstration du refresh token.`
+![Description](screenshots/s6.png)
